@@ -1,0 +1,21 @@
+print("Student Report Card")
+print("*************************************")
+name = input("Enter your Name:")
+age = input("Enter your Age:")
+roll_number = input("Enter your Roll Number:")
+print("*************************************")
+print("Name:", name)
+print("Age:", age)
+print("Roll Number:", roll_number)
+print("*************************************")  
+sub1 = int(input("Enter marks for Subject 1:"))
+sub2 = int(input("Enter marks for Subject 2:")) 
+sub3 = int(input("Enter marks for Subject 3:"))
+sub4 = int(input("Enter marks for Subject 4:"))
+sub5 = int(input("Enter marks for Subject 5:"))
+total_marks = sub1 + sub2 + sub3 + sub4 + sub5
+
+AVERAG = (total_marks /500) * 100
+print("*************************************")
+print("Total Marks:", total_marks)
+print("Average:", AVERAG)
