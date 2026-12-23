@@ -1,115 +1,64 @@
-# 🚀 AIML Internship: Python Power-Up Log
+# 🚀 (Launch) AIML Python Practice
 
-Welcome to my learning lab! I’m building my Python skills during my internship in **Artificial Intelligence and Machine Learning (AIML)**. This log tracks the first six days of my training.
+Welcome to my beginner-friendly Python practice repository for Artificial Intelligence and Machine Learning (AIML). I am using these small scripts to understand core language concepts and build confidence one example at a time.
 
-> **Mission:** Learn the Python fundamentals that help power bigger AIML projects.
+These are beginner practice scripts rather than a complete application. Some scripts are interactive, and some examples in `sets.py` and the earlier part of `string.py` are commented out.
 
-## 🧭 Mission Control
+## 🧭 (Navigation) Contents
 
-Jump to a training day:
+- [Learning topics](#learning-topics)
+- [File guide](#file-guide)
+- [Run the scripts](#run-the-scripts)
+- [Learning note](#learning-note)
 
-- [Day 1: Python Basics](#day-1-python-basics-and-syntax)
-- [Day 2: Data Types and Operators](#day-2-data-types-and-operators)
-- [Day 3: Strings](#day-3-strings)
-- [Day 4: Lists and Tuples](#day-4-lists-and-tuples)
-- [Day 5: Sets and Dictionaries](#day-5-sets-and-dictionaries)
-- [Day 6: Conditional Statements](#day-6-conditional-statements)
+## 📚 (Learning) Learning topics
 
-## ✅ Training Checkpoints
+- Interactive input and numeric processing
+- Arithmetic, comparison, assignment, logical, and bitwise operators
+- Conditionals
+- String transformations, searching, counting, cleanup, and word analysis
+- List indexing, mutation, aggregation, nesting, reversing, and searching
+- Tuple creation, indexing, conversion, aggregation, membership, unpacking, and nesting
+- Set creation, updates, removals, counting, and membership
+- Employee record and student report input and formatting
 
-- [x] Day 1 — Python basics and syntax
-- [x] Day 2 — Data types and operators
-- [x] Day 3 — Strings
-- [x] Day 4 — Lists and tuples
-- [x] Day 5 — Sets and dictionaries
-- [x] Day 6 — Conditional statements
+## 🗂️ (Files) File guide
 
-## 🎮 Daily Python Missions
+- [Input and operators: `input.py`](input.py) - Practice with interactive numeric input, arithmetic and comparison operations, assignment and logical operators, bitwise operators, and conditionals.
+- [String practice: `string.py`](string.py) - Practice string transformations, searching and counting, whitespace cleanup, word count, and longest-word exercises. Earlier examples are commented out.
+- [List practice: `listtask.py`](listtask.py) - Practice list indexing and mutation, aggregation, counting, concatenation, nested-list updates, reversing, and searching.
+- [Tuple practice: `tupletask.py`](tupletask.py) - Practice tuple creation and indexing, counting, length, conversion, minimum and maximum values, sum, membership, unpacking, and nested tuples.
+- [Set practice: `sets.py`](sets.py) - Practice set creation, counting, adding and updating values, removing values, and membership. The examples are currently commented out.
+- [Employee record: `emp_record.py`](emp_record.py) - Prompt for employee details and print the resulting record.
+- [Student report: `student_report.py`](student_report.py) - Collect student details and five marks, then print the total and percentage.
+- [Placeholder task marker: `disc.py`](disc.py) - This file only contains a task marker and is not yet implemented.
 
-Open a day to see its topic and mini-mission. Mark a mission complete by changing `[ ]` to `[x]` after trying it.
+## ⚙️ (Setup) Run the scripts
 
-### Day 1: Python Basics and Syntax
+Open PowerShell in the repository folder, confirm that Python is available, and run the script you want to practice:
 
-<details>
-<summary>Open Day 1 mission</summary>
+```powershell
+python --version
+python input.py
+```
 
-**Learned:** Python's basic syntax and program structure.
+For the other scripts, use the same pattern:
 
-**Mini-mission:** Write a tiny Python program that prints a greeting and introduces you.
+```powershell
+python string.py
+python listtask.py
+python tupletask.py
+python sets.py
+python emp_record.py
+python student_report.py
+```
 
-- [ ] Try the mission
+If a script prompts for input, enter values when requested and press Enter.
 
-</details>
+## 💡 (Tip) Learning note
 
-### Day 2: Data Types and Operators
+Keep experimenting, check the output, and change one line at a time to see what happens. Practice is the goal, so an unfinished or commented example is useful progress rather than a missing solution.
 
-<details>
-<summary>Open Day 2 mission</summary>
+## 📅 (Date) Current date
 
-**Learned:** Python data types and operators.
-
-**Mini-mission:** Pick two numbers, use an arithmetic operator, and print the result.
-
-- [ ] Try the mission
-
-</details>
-
-### Day 3: Strings
-
-<details>
-<summary>Open Day 3 mission</summary>
-
-**Learned:** Strings, a sequential data type used to work with text.
-
-**Mini-mission:** Create a string and print its length.
-
-- [ ] Try the mission
-
-</details>
-
-### Day 4: Lists and Tuples
-
-<details>
-<summary>Open Day 4 mission</summary>
-
-**Learned:** Lists and tuples, two sequential data types.
-
-**Mini-mission:** Create a list of three favorite topics and a tuple containing three fixed values.
-
-- [ ] Try the mission
-
-</details>
-
-### Day 5: Sets and Dictionaries
-
-<details>
-<summary>Open Day 5 mission</summary>
-
-**Learned:** Sets and dictionaries for organizing data.
-
-**Mini-mission:** Put a few values, including a duplicate, in a set. Then make a dictionary with a few key-value pairs.
-
-- [ ] Try the mission
-
-</details>
-
-### Day 6: Conditional Statements
-
-<details>
-<summary>Open Day 6 mission</summary>
-
-**Learned:** Python conditional statements, including `if`, `if-else`, and `if-elif-else`.
-
-**Mini-mission:** Write a program that checks whether a number is positive, negative, or zero, and whether it is even or odd.
-
-- [ ] Try the mission
-
-</details>
-
-## 🗂️ Project Files
-
-The Python files in this repository contain practice exercises from my training.
-
-## 🔜 Next Level
-
-I’ll keep adding new topics and exercises as my internship continues. More Python power-ups ahead!
+23 December 2026
