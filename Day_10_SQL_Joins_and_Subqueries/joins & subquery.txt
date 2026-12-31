@@ -1,0 +1,227 @@
+-- SQL Practical: JOINs and Subqueries
+-- MySQL setup (run once if these tables do not already exist):
+-- CREATE DATABASE nakul;
+-- USE nakul;
+--
+-- CREATE TABLE departments (
+--     DepartmentId INT PRIMARY KEY,
+--     DepartmentName VARCHAR(100),
+--     Manager VARCHAR(100)
+-- );
+--
+-- CREATE TABLE employee (
+--     id INT PRIMARY KEY,
+--     Fname VARCHAR(100),
+--     Lname VARCHAR(100),
+--     DepartmentId INT,
+--     salary INT,
+--     FOREIGN KEY (DepartmentId) REFERENCES departments(DepartmentId)
+-- );
+--
+-- INSERT INTO departments VALUES
+-- (1, 'IT', 'Rahul'),
+-- (2, 'Marketing', 'Priya'),
+-- (3, 'HR', 'Amit'),
+-- (4, 'AIDS', 'Rahul'),
+-- (5, 'ENTC', 'Suresh'),
+-- (6, 'Finance', 'Neha');
+--
+-- INSERT INTO employee VALUES
+-- (1, 'Nakul', 'Godse', 1, 60000),
+-- (2, 'Nutan', 'Godse', 1, 50000),
+-- (3, 'Roshan', 'Ughade', 1, 70000),
+-- (4, 'Bhavesh', 'Jadhav', 2, 45000),
+-- (5, 'Yash', 'Bhamre', 2, 55000),
+-- (6, 'Nishit', 'Khandar', 3, 30000),
+-- (7, 'Aditi', 'Patil', 3, 40000),
+-- (8, 'Om', 'Sharma', 4, 80000),
+-- (9, 'Sneha', 'Pawar', 4, 35000),
+-- (10, 'Karan', 'More', 5, 25000),
+-- (11, 'Pooja', 'Shinde', 5, 90000),
+-- (12, 'Rohan', 'Deshmukh', NULL, 20000);
+
+-- Q1. Display all employees and their department names.
+SELECT e.Fname, e.Lname, d.DepartmentName
+FROM employee AS e
+LEFT JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId;
+
+-- Q2. Display all departments, including those without employees.
+SELECT e.Fname, e.Lname, d.DepartmentName
+FROM employee AS e
+RIGHT JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId;
+
+-- Q3. Display employees assigned to a valid department.
+SELECT e.Fname, e.Lname, d.DepartmentName
+FROM employee AS e
+INNER JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId;
+
+-- Q4. Display all employees and departments, including unmatched records.
+SELECT e.Fname, e.Lname, d.DepartmentName
+FROM employee AS e
+LEFT JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId
+UNION
+SELECT e.Fname, e.Lname, d.DepartmentName
+FROM employee AS e
+RIGHT JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId;
+
+-- Q5. Display every possible employee and department combination.
+SELECT e.Fname, e.Lname, d.DepartmentName
+FROM employee AS e
+CROSS JOIN departments AS d;
+
+-- Q6. Display pairs of employees working in the same department.
+SELECT e1.Fname AS Employee1, e2.Fname AS Employee2, e1.DepartmentId
+FROM employee AS e1
+INNER JOIN employee AS e2
+    ON e1.DepartmentId = e2.DepartmentId
+WHERE e1.id < e2.id;
+
+-- Q7. Display each employee, department, and department manager.
+SELECT e.Fname, e.Lname, d.DepartmentName, d.Manager
+FROM employee AS e
+INNER JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId;
+
+-- Q8. Display employees whose department manager is Rahul.
+SELECT e.Fname, e.Lname
+FROM employee AS e
+INNER JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId
+WHERE d.Manager = 'Rahul';
+
+-- Q9. Count employees in each department.
+SELECT d.DepartmentName, COUNT(e.id) AS TotalEmployees
+FROM departments AS d
+LEFT JOIN employee AS e
+    ON d.DepartmentId = e.DepartmentId
+GROUP BY d.DepartmentId, d.DepartmentName;
+
+-- Q10. Display departments that do not have employees.
+SELECT d.DepartmentName
+FROM employee AS e
+RIGHT JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId
+WHERE e.id IS NULL;
+
+-- Q11. Display employees earning more than the average salary.
+SELECT *
+FROM employee
+WHERE salary > (SELECT AVG(salary) FROM employee);
+
+-- Q12. Display employees earning less than the average salary.
+SELECT *
+FROM employee
+WHERE salary < (SELECT AVG(salary) FROM employee);
+
+-- Q13. Display departments with total salaries greater than 50000.
+SELECT d.DepartmentName, SUM(e.salary) AS TotalSalary
+FROM departments AS d
+INNER JOIN employee AS e
+    ON d.DepartmentId = e.DepartmentId
+GROUP BY d.DepartmentId, d.DepartmentName
+HAVING SUM(e.salary) > 50000;
+
+-- Q14. Display employees in departments with total salaries over 50000.
+SELECT *
+FROM employee
+WHERE DepartmentId IN (
+    SELECT DepartmentId
+    FROM employee
+    GROUP BY DepartmentId
+    HAVING SUM(salary) > 50000
+);
+
+-- Q15. Display employees earning the maximum salary.
+SELECT *
+FROM employee
+WHERE salary = (SELECT MAX(salary) FROM employee);
+
+-- Q16. Display employees earning the minimum salary.
+SELECT *
+FROM employee
+WHERE salary = (SELECT MIN(salary) FROM employee);
+
+-- Q17. Display employees earning more than every employee in Marketing.
+SELECT *
+FROM employee
+WHERE salary > ALL (
+    SELECT e.salary
+    FROM employee AS e
+    INNER JOIN departments AS d
+        ON e.DepartmentId = d.DepartmentId
+    WHERE d.DepartmentName = 'Marketing'
+);
+
+-- Q18. Display employees earning more than at least one employee in Marketing.
+SELECT *
+FROM employee
+WHERE salary > ANY (
+    SELECT e.salary
+    FROM employee AS e
+    INNER JOIN departments AS d
+        ON e.DepartmentId = d.DepartmentId
+    WHERE d.DepartmentName = 'Marketing'
+);
+
+-- Q19. Display employees in departments managed by Rahul.
+SELECT *
+FROM employee
+WHERE DepartmentId IN (
+    SELECT DepartmentId
+    FROM departments
+    WHERE Manager = 'Rahul'
+);
+
+-- Q20. Display departments with more than two employees.
+SELECT d.DepartmentName, COUNT(e.id) AS TotalEmployees
+FROM departments AS d
+INNER JOIN employee AS e
+    ON d.DepartmentId = e.DepartmentId
+GROUP BY d.DepartmentId, d.DepartmentName
+HAVING COUNT(e.id) > 2;
+
+-- Q21. Display above-average earners with their department names.
+SELECT e.Fname, e.Lname, d.DepartmentName, e.salary
+FROM employee AS e
+INNER JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId
+WHERE e.salary > (SELECT AVG(salary) FROM employee);
+
+-- Q22. Display employees working under Rahul.
+SELECT e.Fname, e.Lname, d.Manager
+FROM employee AS e
+INNER JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId
+WHERE d.Manager = 'Rahul';
+
+-- Q23. Display the department with the highest total salary.
+SELECT d.DepartmentName, SUM(e.salary) AS TotalSalary
+FROM employee AS e
+INNER JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId
+GROUP BY d.DepartmentId, d.DepartmentName
+ORDER BY TotalSalary DESC
+LIMIT 1;
+
+-- Q24. Display employees who are not assigned to a department.
+SELECT e.*
+FROM employee AS e
+LEFT JOIN departments AS d
+    ON e.DepartmentId = d.DepartmentId
+WHERE d.DepartmentId IS NULL;
+
+-- Q25. Display employees earning more than every employee in HR.
+SELECT *
+FROM employee
+WHERE salary > ALL (
+    SELECT e.salary
+    FROM employee AS e
+    INNER JOIN departments AS d
+        ON e.DepartmentId = d.DepartmentId
+    WHERE d.DepartmentName = 'HR'
+);

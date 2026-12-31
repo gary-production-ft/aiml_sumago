@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="900" height="215" role="img" aria-label="11-Day Learning Journey Roadmap">
+  <defs>
+    <linearGradient id="roadBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="35%" stop-color="#818CF8" />
+      <stop offset="70%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="215" rx="16" fill="url(#roadBg)" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Section Header -->
+  <text x="32" y="34" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#94A3B8">
+    CURRICULUM PROGRESSION PIPELINE
+  </text>
+
+  <!-- Base Track Line -->
+  <line x1="115" y1="88" x2="785" y2="88" stroke="#1E293B" stroke-width="6" stroke-linecap="round" />
+  <!-- Active Gradient Line -->
+  <line x1="115" y1="88" x2="785" y2="88" stroke="url(#trackGrad)" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6">
+    <animate attributeName="stroke-dashoffset" from="32" to="0" dur="1.8s" repeatCount="indefinite" />
+  </line>
+
+  <!-- Traveling Signal Orb -->
+  <circle r="5.5" fill="#F8FAFC">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M115,88 L785,88" />
+  </circle>
+
+  <!-- Phase 1: Python Core -->
+  <g transform="translate(115, 88)">
+    <circle r="18" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5" />
+    <circle r="24" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5">
+      <animate attributeName="r" values="20;27;20" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" values="0.5;0;0.5" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <text y="5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#38BDF8">01</text>
+    <text y="42" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Python Core</text>
+    <text y="60" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94A3B8">Days 01 – 04</text>
+    <text y="76" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748B">Syntax, Ops, Loops, DS</text>
+  </g>
+
+  <!-- Phase 2: Data Science Stack -->
+  <g transform="translate(338, 88)">
+    <circle r="18" fill="#0F172A" stroke="#818CF8" stroke-width="2.5" />
+    <circle r="24" fill="none" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.5">
+      <animate attributeName="r" values="20;27;20" dur="3s" begin="0.75s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" values="0.5;0;0.5" dur="3s" begin="0.75s" repeatCount="indefinite" />
+    </circle>
+    <text y="5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#818CF8">02</text>
+    <text y="42" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Data Stack</text>
+    <text y="60" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94A3B8">Days 05 – 06</text>
+    <text y="76" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748B">NumPy &amp; Pandas</text>
+  </g>
+
+  <!-- Phase 3: Databases & SQL -->
+  <g transform="translate(562, 88)">
+    <circle r="18" fill="#0F172A" stroke="#34D399" stroke-width="2.5" />
+    <circle r="24" fill="none" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.5">
+      <animate attributeName="r" values="20;27;20" dur="3s" begin="1.5s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" values="0.5;0;0.5" dur="3s" begin="1.5s" repeatCount="indefinite" />
+    </circle>
+    <text y="5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#34D399">03</text>
+    <text y="42" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">RDBMS &amp; SQL</text>
+    <text y="60" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94A3B8">Days 07 – 10</text>
+    <text y="76" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748B">DDL/DML, Joins, Subqueries</text>
+  </g>
+
+  <!-- Phase 4: Visualization -->
+  <g transform="translate(785, 88)">
+    <circle r="18" fill="#0F172A" stroke="#F59E0B" stroke-width="2.5" />
+    <circle r="24" fill="none" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.5">
+      <animate attributeName="r" values="20;27;20" dur="3s" begin="2.25s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" values="0.5;0;0.5" dur="3s" begin="2.25s" repeatCount="indefinite" />
+    </circle>
+    <text y="5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="800" fill="#F59E0B">04</text>
+    <text y="42" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Visualization</text>
+    <text y="60" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" fill="#94A3B8">Day 11</text>
+    <text y="76" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748B">Matplotlib Plotting</text>
+  </g>
+</svg>

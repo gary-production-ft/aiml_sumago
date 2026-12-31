@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="900" height="100" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="900" height="100" fill="url(#waveGrad2)" />
+
+    <path fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="
+          M0,45 Q225,15 450,45 T900,45 L900,100 L0,100 Z;
+          M0,45 Q225,75 450,45 T900,45 L900,100 L0,100 Z;
+          M0,45 Q225,15 450,45 T900,45 L900,100 L0,100 Z" />
+    </path>
+
+    <path fill="#0B1120" fill-opacity="0.65">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="
+          M0,58 Q225,82 450,58 T900,58 L900,100 L0,100 Z;
+          M0,58 Q225,32 450,58 T900,58 L900,100 L0,100 Z;
+          M0,58 Q225,82 450,58 T900,58 L900,100 L0,100 Z" />
+    </path>
+
+    <text x="450" y="55" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.6" fill="#E2E8F0">
+      AIML &amp; Data Analytics Practice Repository • Step-by-Step From Python to SQL &amp; Visualization
+    </text>
+  </g>
+</svg>
