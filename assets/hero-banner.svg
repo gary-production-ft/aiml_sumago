@@ -97,17 +97,17 @@
     <rect x="44" y="130" width="380" height="4" rx="2" fill="url(#accentGrad)" />
 
     <!-- Subtitle -->
-    <text x="44" y="164" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15.5" fill="#CBD5E1">
-      11-Day Structured Track: Python Core  →  NumPy  →  Pandas  →  SQL  →  Matplotlib
+    <text x="44" y="164" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">
+      12-Day Track: Python Core → NumPy → Pandas → SQL → Matplotlib → Seaborn
     </text>
 
     <!-- Bottom Stat Pills -->
     <g font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600">
       <rect x="44" y="190" width="112" height="30" rx="8" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5" />
-      <text x="100" y="209.5" text-anchor="middle" fill="#7DD3FC">11 Syllabus Days</text>
+      <text x="100" y="209.5" text-anchor="middle" fill="#7DD3FC">12 Syllabus Days</text>
 
       <rect x="168" y="190" width="118" height="30" rx="8" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.5" />
-      <text x="227" y="209.5" text-anchor="middle" fill="#C7D2FE">12 Python Scripts</text>
+      <text x="227" y="209.5" text-anchor="middle" fill="#C7D2FE">13 Python Scripts</text>
 
       <rect x="298" y="190" width="124" height="30" rx="8" fill="#0F172A" stroke="#34D399" stroke-opacity="0.5" />
       <text x="360" y="209.5" text-anchor="middle" fill="#6EE7B7">25+ SQL Queries</text>

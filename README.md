@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/Pandas-30%20Tasks-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/MySQL-25%20Queries-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-25%20Tasks-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
 </p>
 
 <p align="center">
@@ -21,14 +22,14 @@
 
 ## 🌟 About This Journey
 
-Welcome to my **AIML & Data Analytics Training Repository**. This repository documents my hands-on progression from foundational Python programming to array computing (**NumPy**), tabular data preprocessing (**Pandas**), relational databases (**SQL**), and data visualization (**Matplotlib**), organized in syllabus order from **Day 01** through **Day 11**.
+Welcome to my **AIML & Data Analytics Training Repository**. This repository documents my hands-on progression from foundational Python programming to array computing (**NumPy**), tabular data preprocessing (**Pandas**), relational databases (**SQL**), and data visualization (**Matplotlib** & **Seaborn**), organized in syllabus order from **Day 01** through **Day 12**.
 
 ---
 
 ## 🧭 Curriculum Roadmap
 
 <p align="center">
-  <img src="assets/journey-roadmap.svg" alt="11-Day Curriculum Progression Pipeline" width="100%" />
+  <img src="assets/journey-roadmap.svg" alt="12-Day Curriculum Progression Pipeline" width="100%" />
 </p>
 
 ---
@@ -48,6 +49,7 @@ Welcome to my **AIML & Data Analytics Training Repository**. This repository doc
 | **09** | Aggregate functions, GROUP BY and HAVING | [Day_09_SQL_Aggregates_GroupBy_Having](Day_09_SQL_Aggregates_GroupBy_Having/README.md) | *Aggregates cross-referenced in Day 10* | 🗂️ Prepared |
 | **10** | SQL joins and subqueries | [Day_10_SQL_Joins_and_Subqueries](Day_10_SQL_Joins_and_Subqueries/README.md) | `joins & subquery.txt` | ✅ Completed |
 | **11** | Data visualization with Matplotlib | [Day_11_Data_Visualization_Matplotlib](Day_11_Data_Visualization_Matplotlib/README.md) | `matplot.py` | ✅ Completed |
+| **12** | Data visualization & EDA with Seaborn | [Day_12_Data_Visualization_Seaborn](Day_12_Data_Visualization_Seaborn/README.md) | `seaborn.py` | ✅ Completed |
 
 ---
 
@@ -95,10 +97,12 @@ Welcome to my **AIML & Data Analytics Training Repository**. This repository doc
 </details>
 
 <details>
-<summary><b>Phase 4 — Data Visualization (Day 11)</b></summary>
+<summary><b>Phase 4 — Data Visualization (Days 11 – 12)</b></summary>
 
 - **Day 11 — Data Visualization with Matplotlib**
   - [matplot.py](Day_11_Data_Visualization_Matplotlib/matplot.py): Line chart setup with `matplotlib.pyplot`, axis labels, title, and figure rendering.
+- **Day 12 — Data Visualization & EDA with Seaborn**
+  - [seaborn.py](Day_12_Data_Visualization_Seaborn/seaborn.py): 25-task practical assignment (`1-1-2027`) covering data loading/inspection, cleaning (`?` replacement, mean/`"Unknown"` imputation, `Department` standardization), 9 Seaborn plot types (`scatterplot`, `boxplot`, `lineplot`, `barplot`, `histplot`, `kdeplot`, `countplot`, correlation `heatmap`, `violinplot`), and plot interpretations. *(Reads `C:\Users\lenovo\Downloads\train.csv`, not bundled in this repository.)*
 
 </details>
 
@@ -110,7 +114,7 @@ Welcome to my **AIML & Data Analytics Training Repository**. This repository doc
 
 ```powershell
 python --version
-pip install numpy pandas matplotlib
+pip install numpy pandas matplotlib seaborn
 ```
 
 ### 2. Run Any Day's Script
@@ -120,6 +124,7 @@ python .\Day_01_Python_Fundamentals\emp_record.py
 python .\Day_04_Python_Functions_and_Data_Structures\functions.py
 python .\Day_05_NumPy_Arrays_and_Operations\numpy_demo.py
 python .\Day_11_Data_Visualization_Matplotlib\matplot.py
+python .\Day_12_Data_Visualization_Seaborn\seaborn.py
 ```
 
 ### 3. Run SQL Practical (Day 10)
