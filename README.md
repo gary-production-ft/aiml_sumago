@@ -49,7 +49,7 @@ Welcome to my **AIML & Data Analytics Training Repository**. This repository doc
 | **09** | Aggregate functions, GROUP BY and HAVING | [Day_09_SQL_Aggregates_GroupBy_Having](Day_09_SQL_Aggregates_GroupBy_Having/README.md) | *Aggregates cross-referenced in Day 10* | 🗂️ Prepared |
 | **10** | SQL joins and subqueries | [Day_10_SQL_Joins_and_Subqueries](Day_10_SQL_Joins_and_Subqueries/README.md) | `joins & subquery.txt` | ✅ Completed |
 | **11** | Data visualization with Matplotlib | [Day_11_Data_Visualization_Matplotlib](Day_11_Data_Visualization_Matplotlib/README.md) | `matplot.py` | ✅ Completed |
-| **12** | Data visualization & EDA with Seaborn | [Day_12_Data_Visualization_Seaborn](Day_12_Data_Visualization_Seaborn/README.md) | `seaborn.py` | ✅ Completed |
+| **12** | Data visualization & EDA with Seaborn | [Day_12_Data_Visualization_Seaborn](Day_12_Data_Visualization_Seaborn/README.md) | `seaborn.py`, `student_marks.csv` | ✅ Completed |
 
 ---
 
@@ -102,7 +102,7 @@ Welcome to my **AIML & Data Analytics Training Repository**. This repository doc
 - **Day 11 — Data Visualization with Matplotlib**
   - [matplot.py](Day_11_Data_Visualization_Matplotlib/matplot.py): Line chart setup with `matplotlib.pyplot`, axis labels, title, and figure rendering.
 - **Day 12 — Data Visualization & EDA with Seaborn**
-  - [seaborn.py](Day_12_Data_Visualization_Seaborn/seaborn.py): 25-task practical assignment (`1-1-2027`) covering data loading/inspection, cleaning (`?` replacement, mean/`"Unknown"` imputation, `Department` standardization), 9 Seaborn plot types (`scatterplot`, `boxplot`, `lineplot`, `barplot`, `histplot`, `kdeplot`, `countplot`, correlation `heatmap`, `violinplot`), and plot interpretations. *(Reads `C:\Users\lenovo\Downloads\train.csv`, not bundled in this repository.)*
+  - [seaborn.py](Day_12_Data_Visualization_Seaborn/seaborn.py) & [student_marks.csv](Day_12_Data_Visualization_Seaborn/student_marks.csv): 25-task practical assignment (`1-1-2027`) covering data loading/inspection, cleaning (duplicates, `"?"` replacement, mean/`"Unknown"` imputation, `Department` standardization), 9 Seaborn plot types (`scatterplot`, `boxplot`, `lineplot`, `barplot`, `histplot`, `kdeplot`, `countplot`, correlation `heatmap`, `violinplot`), and plot interpretations.
 
 </details>
 
