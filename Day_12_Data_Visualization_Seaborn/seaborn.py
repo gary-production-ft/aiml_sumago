@@ -1,5 +1,4 @@
-# SEABORN PRACTICAL ASSIGNMENT - 02
-# Student name: ____________________
+
 # Date: 1-1-2027
 # Dataset: student_marks.csv
 
